@@ -1,6 +1,6 @@
 # 🏥 PulseTwin AI – Digital ICU Twin (MVP)
 
-A hackathon-ready web app simulating an ICU patient digital twin.
+A  web app simulating an ICU patient digital twin.
 Features real-time risk scoring, anomaly detection, and voice-to-clinical-note conversion.
 
 ---
@@ -165,7 +165,4 @@ Health check endpoint.
 
 **Status thresholds:** Stable (0–29) · Warning (30–59) · Critical (60–100)
 
----
 
-## ⚠️ Disclaimer
-This is a prototype for demonstration purposes only. Not intended for actual clinical use.
